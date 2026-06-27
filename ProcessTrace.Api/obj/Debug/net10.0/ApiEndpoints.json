@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "ProcessTrace.Api.Controllers.ProcessesController",
+    "Method": "Get",
+    "RelativePath": "api/processes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ProcessTrace.Api.Controllers.ProcessesController",
+    "Method": "Create",
+    "RelativePath": "api/processes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "process",
+        "Type": "ProcessTrace.Api.Controllers.ProcessDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ProcessTrace.Api.Controllers.ProcessesController",
+    "Method": "Approve",
+    "RelativePath": "api/processes/{id}/approve",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ProcessTrace.Api.Controllers.ProcessesController",
+    "Method": "Reject",
+    "RelativePath": "api/processes/{id}/reject",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
